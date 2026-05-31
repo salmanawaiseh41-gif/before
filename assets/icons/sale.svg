@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" rx="30" fill="#06151c"/>
+<path d="M70 80h210l50 70-50 70H70z" fill="#0ec7d8"/>
+<circle cx="277" cy="150" r="18" fill="#06151c"/>
+<text x="165" y="165" text-anchor="middle" fill="#06151c" font-family="Arial" font-size="60" font-weight="700">SALE</text>
+<text x="200" y="255" text-anchor="middle" fill="#f6c04f" font-family="Arial" font-size="30">SPECIAL OFFERS</text>
+</svg>

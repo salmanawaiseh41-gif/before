@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" rx="30" fill="#07171f"/>
+<rect x="92" y="78" width="216" height="135" rx="18" fill="#0ec7d8"/>
+<rect x="120" y="102" width="50" height="65" fill="#06151c"/>
+<rect x="190" y="102" width="90" height="16" fill="#06151c"/>
+<rect x="190" y="135" width="90" height="16" fill="#06151c"/>
+<rect x="190" y="168" width="90" height="16" fill="#06151c"/>
+<rect x="160" y="213" width="80" height="18" fill="#f6c04f"/>
+<text x="200" y="270" text-anchor="middle" fill="#e9fbff" font-family="Arial" font-size="30">STUDIO</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<rect width="400" height="300" rx="30" fill="#051116"/>
+<rect x="70" y="95" width="260" height="150" rx="18" fill="#0ec7d8"/>
+<rect x="190" y="95" width="28" height="150" fill="#f6c04f"/>
+<rect x="65" y="120" width="270" height="30" fill="#f6c04f"/>
+<path d="M198 94c-44-2-60-28-49-48 13-23 45-3 54 45M210 94c44-4 58-31 46-50-15-23-46 1-52 47" fill="none" stroke="#f6c04f" stroke-width="14" stroke-linecap="round"/>
+<text x="200" y="275" text-anchor="middle" fill="#e9fbff" font-family="Arial" font-size="30">GIFT CARD</text>
+</svg>
